@@ -21,7 +21,7 @@
 ### Game Design
 
 #### Objective
-pass through the obstacles to beat own personal high score  
+____________**Also**____________. pass through the obstacles to beat own personal high score  
 
 #### Gameplay Mechanics
 endless scroller,  constant random spawning obstacles
